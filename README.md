@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Neenu 👋
 
-<!--
-**neenucheryangattu/neenucheryangattu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### React.js Developer | 4.5+ Years of Experience
 
-Here are some ideas to get you started:
+I'm a React.js developer with 4.5+ years of experience building modern, scalable web applications. I'm currently expanding my backend expertise by learning Node.js, Express.js, and PostgreSQL to transition into a Full-Stack Developer role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Learning
+
+* Node.js
+* Express.js
+* PostgreSQL
+* REST APIs
+* Authentication (JWT)
+* Docker
+* Redis
+
+## 💻 Tech Stack
+
+* React.js
+* React Native
+* JavaScript
+* TypeScript
+* HTML5
+* CSS3
+* Node.js (Learning)
+* PostgreSQL (Learning)
+* Git & GitHub
+
+## 🎯 2026 Goals
+
+* Become a proficient Full-Stack Developer
+* Build production-ready full-stack applications
+* Master backend development with Node.js and PostgreSQL
+* Contribute to open-source projects
+* Continuously learn and improve as a software engineer
+
+## 📫 Connect with Me
+
+* LinkedIn: https://www.linkedin.com/in/neenu-c-3a40b7194/
